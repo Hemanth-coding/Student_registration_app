@@ -33,7 +33,7 @@ React Hooks
 </p>
 <hr>
 <h2>Project Goals</h2>
-<hr>
+
 <p>To practise React fundamentals, component-based development, state management, event handling, and building interactive user interfaces.</p>
 
 
