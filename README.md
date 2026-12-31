@@ -1,8 +1,8 @@
 <h1>Student Registration And Management App</h1>
 <p>A React-based Student Registration and Management Application designed to provide a simple and user-friendly interface for student registration and record management.</p>
-<hr>
+
 <h2>Features:</h2>
-<hr>
+
 <p>Student Registration: Register students using their basic details.
 
 Login Interface: A simple login interface for registered users.
@@ -14,10 +14,10 @@ Dashboard: Displays a welcome message, account information, and student statisti
 Student Management: View, search, and delete registered student records.
 
 Local Storage: Uses browser LocalStorage to store student registration details.</p>
-<hr>
+
 
 <h2>Tech Stack:</h2>
-<hr>
+
 
 <p>React.js
 
@@ -36,7 +36,7 @@ React Hooks
 <hr>
 <p>To practise React fundamentals, component-based development, state management, event handling, and building interactive user interfaces.</p>
 
-<hr>
+
 <h2>Screenshorts:</h2>
 <h3>Home Page</h3>
 <img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/22bafa64-6be4-43e5-bcdf-bd0b0a9e234b" />
