@@ -39,7 +39,11 @@ React Hooks
 
 <h2>Screenshorts:</h2>
 <h3>Home Page</h3>
-<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/22bafa64-6be4-43e5-bcdf-bd0b0a9e234b" />
+<img width="1917" height="875" alt="image" src="https://github.com/user-attachments/assets/9e40e2ac-aa74-41c1-a2b2-0e262c3fb80d" />
+
+<h3>Login Page</h3>
+<img width="1912" height="862" alt="image" src="https://github.com/user-attachments/assets/16746061-ac10-4272-8b04-fe18f3b32fa9" />
+
 <h3>Forgot Password</h3>
 <img width="1917" height="876" alt="image" src="https://github.com/user-attachments/assets/3cc9bc81-8483-4784-8d5c-438ee72cfe43" />
 <h3>Dashboard</h3>
