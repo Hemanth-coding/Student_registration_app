@@ -1,0 +1,148 @@
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    background: #f5f3fa;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+
+.dashboard-sidebar {
+    width: 240px;
+    background: linear-gradient(to bottom, #3900a8, #4b0078);
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-sidebar h2 {
+    font-size: 23px;
+    margin-bottom: 45px;
+}
+
+.dashboard-sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.dashboard-sidebar nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.dashboard-sidebar nav a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.dashboard-sidebar button {
+    margin-top: auto;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #3900a8;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Main Content */
+
+.dashboard-main {
+    flex: 1;
+    padding: 40px;
+}
+
+.dashboard-header h1 {
+    color: #3900a8;
+    font-size: 30px;
+}
+
+.dashboard-header p {
+    color: #777;
+    margin-top: 8px;
+}
+
+/* Statistics */
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.stat-card h3 {
+    color: #777;
+    font-size: 16px;
+}
+
+.stat-card h1 {
+    color: #4300b5;
+    margin-top: 15px;
+}
+
+/* Profile */
+
+.profile-card {
+    background: white;
+    margin-top: 35px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.profile-card h2 {
+    color: #3900a8;
+    margin-bottom: 25px;
+}
+
+.profile-details p {
+    color: #555;
+    margin: 18px 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .dashboard-sidebar {
+        width: auto;
+        padding: 20px;
+    }
+
+    .dashboard-sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .dashboard-sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .dashboard-sidebar button {
+        margin-top: 20px;
+    }
+
+    .dashboard-main {
+        padding: 20px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+}

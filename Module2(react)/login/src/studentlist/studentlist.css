@@ -1,0 +1,140 @@
+.student-list-container {
+    min-height: 100vh;
+    padding: 40px;
+    background: #f5f3fa;
+    font-family: Arial, sans-serif;
+}
+
+.student-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.student-list-header h1 {
+    color: #3900a8;
+    font-size: 30px;
+}
+
+.student-list-header p {
+    color: #777;
+    margin-top: 10px;
+}
+
+.student-list-header button {
+    background: #4300b5;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.student-list-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.student-list-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.student-list-top h2 {
+    color: #3900a8;
+}
+
+.student-list-top span {
+    color: #777;
+}
+
+.student-search {
+    margin-bottom: 25px;
+}
+
+.student-search input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.student-search input:focus {
+    border-color: #4300b5;
+}
+
+.student-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.student-table-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.student-table-wrapper th {
+    background: #eee8ff;
+    color: #3900a8;
+    padding: 16px;
+    text-align: left;
+}
+
+.student-table-wrapper td {
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.active-status {
+    background: #e0f7e9;
+    color: #168344;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.delete-button {
+    background: #ffe5e5;
+    color: #d62828;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: #ffcccc;
+}
+
+@media (max-width: 600px) {
+
+    .student-list-container {
+        padding: 20px;
+    }
+
+    .student-list-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .student-list-card {
+        padding: 18px;
+    }
+
+    .student-list-top {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
