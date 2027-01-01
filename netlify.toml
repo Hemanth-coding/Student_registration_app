@@ -1,0 +1,6 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  base = "Module2(react)/login"
+  command = "npm ci && npm run build"
+  publish = "build"
