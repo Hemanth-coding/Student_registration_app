@@ -95,16 +95,18 @@ const LoginSignup = ({ onForgotPassword, onLoginSuccess }) => {
                         <input type="password" name="password" placeholder="Password" required/>
                     </div>
                 </div>
-                <div className="forgot-password">
-                    forgot password?{" "}
-                    <button
-                        type="button"
-                        className="forgot-link"
-                        onClick={onForgotPassword}
-                    >
-                        Click here
-                    </button>
-                </div>
+                {action === "Login" && (
+                    <div className="forgot-password">
+                        forgot password?{" "}
+                        <button
+                            type="button"
+                            className="forgot-link"
+                            onClick={onForgotPassword}
+                        >
+                            Click here
+                        </button>
+                    </div>
+                )}
                 <div className="submit-container">
                     <button
                         type={action === "Sign Up" ? "submit" : "button"}
